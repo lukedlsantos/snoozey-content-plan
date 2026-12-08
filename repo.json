@@ -1,0 +1,13 @@
+{
+  "name": "snoozey-content-plan",
+  "description": "Claude skill: plan your week of posts from your own customer problems and proof, with a version per app.",
+  "topics": [
+    "claude-code",
+    "claude-skills",
+    "content-calendar",
+    "content-strategy",
+    "instagram",
+    "social-media",
+    "marketing"
+  ]
+}
